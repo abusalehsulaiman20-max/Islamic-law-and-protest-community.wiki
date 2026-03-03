@@ -86,4 +86,4 @@ Welcome to the Islamic-law-and-protest-community wiki!
 </script>
 
 </body>
-</html> (message) #unlimited  {articles and messages}] #[post messages]\unlimited
+</html> (message) #unlimited  {articles and messages}] #[post messages]\unlimited /new page_# {message bar}~ can message\ read/(write) _ post\ message/chat _new page/
