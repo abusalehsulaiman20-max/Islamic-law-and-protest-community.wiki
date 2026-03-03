@@ -33,7 +33,7 @@ body {
 }
 
 /* Buttons */
-.green-btn {
+.green-btn {create baton}\functional[new page]
     display: inline-block;
     background-color: #28a745;
     color: white;
